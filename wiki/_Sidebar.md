@@ -1,5 +1,6 @@
 ### 📖 UniSpirits
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
@@ -21,7 +22,7 @@
 - [UniItemEvolution](https://github.com/WernKg/UniItemEvolution/blob/main/wiki/Home.md)
 - [UniMysteryBox](https://github.com/WernKg/UniMysteryBox/blob/main/wiki/Home.md)
 - [UniAdventurers-Path](https://github.com/WernKg/UniAdventurers-Path/blob/main/wiki/Home.md)
-- [UniSpirits](https://github.com/WernKg/UniSpirits/blob/main/wiki/Home.md) **(đang xem)**
+- [UniSpirits](Home.md) **(đang xem)**
 - [UniStore](https://github.com/WernKg/UniStore/blob/main/wiki/Home.md)
 - [UniAdventurerTags](https://github.com/WernKg/UniAdventurerTags/blob/main/wiki/Home.md)
 - [UniWelfare](https://github.com/WernKg/UniWelfare/blob/main/wiki/Home.md)

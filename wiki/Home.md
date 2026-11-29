@@ -1,16 +1,16 @@
-# UniTuTien-Spirits — Linh Thú Hộ Mệnh & Lồng Ấp Trứng
+# UniTuTien-Spirits — Thần Thú & Linh Thú Hộ Thể
 
 > **Plugin Name:** `UniTuTien-Spirits` | **Phiên bản:** `1.0.0-TUTIEN` | **Nền tảng:** Paper `26.2+` / Java `25` | **Tác giả:** `huynhkhacgiang` (`WernKg`)
 
-Hệ thống Linh Thú đồng hành bay cạnh người chơi, Lồng Ấp Trứng 5 ô, lên cấp bằng EXP và Đột Phá Bậc Sao (1 -> 6 Sao) cộng chỉ số trực tiếp qua MythicLib.
+Hệ thống 5 Thần Thú đồng hành bay cạnh người chơi (Thanh Long, Chu Tước, Bạch Hổ, Huyền Vũ, Cửu Vĩ Thiên Hồ), Lồng Ấp Trứng 5 ô với điều kiện săn quái/đào mỏ/câu cá và Đột Phá 6 Bậc Sao cộng chỉ số trực tiếp qua MythicLib.
 
 ## ✨ Tính Năng Nổi Bật
 
-- 5 ô Lồng Ấp Trứng (ô 1 miễn phí, ô 2–5 mở bằng Thánh Tinh/PlayerPoints).
-- 6 bậc sao với giới hạn cấp độ từ Lv.10 đến Lv.60 và hệ số nhân chỉ số lên tới `2.8x`.
-- Linh thú bay theo quỹ đạo quanh người chơi với tần suất hạt tối ưu (`particle-interval-ticks: 10`).
+- 5 Thần Thú với kỹ năng chiến đấu riêng và tăng chỉ số theo công thức `(Base + Growth×(Lv-1)) × StarMultiplier` (tối đa `×2.80` ở 6★ Lv.60).
+- 5 loại Trứng (Phàm → Thái Cổ) & 3 loại Thú Đan (`+50 / +200 / +1,000 EXP`).
 
 ## 📑 Mục Lục Wiki
+- [🎮 **Cẩm nang Chi tiết (Gameplay & Bảng Số Liệu)**](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn (Commands & Permissions)](Commands-and-Permissions.md)
 - [⚙️ Cấu hình & Tối ưu (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp liên plugin (Placeholders & Hooks)](Placeholders-and-Hooks.md)
@@ -18,4 +18,4 @@ Hệ thống Linh Thú đồng hành bay cạnh người chơi, Lồng Ấp Tr�
 
 ## 🔗 Hệ Sinh Thái Liên Kết
 - **GitHub Repository:** [WernKg/UniSpirits](https://github.com/WernKg/UniSpirits)
-- **Lõi Tu Tiên Trung Tâm:** [WernKg/Uni-TuTienCore](https://github.com/WernKg/Uni-TuTienCore)
+- **Lõi Tu Tiên Trung Tâm:** [WernKg/Uni-TuTienCore](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Home.md)
